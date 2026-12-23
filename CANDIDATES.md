@@ -62,3 +62,61 @@ security-checked: methodology only, no scripts run, no credentials.
 3. Package: README names the competition and links it, badges point at
    this competition and this repository; CANDIDATES.md records the
    concepts and this review; no extra files ship.
+
+## v2 upgrade (2026-12-23, r1 175/1417, score 659053)
+
+Why + skill: one-image pairwise judge reads at a glance; v2 must be one
+iconic corgi+ramen zero-g subject, larger and clearer than v1, focal
+point <2s — ai-image-prompting (5-layer prompt, negative constraints,
+iterate one variable) + illustrator (concept before rendering, focal
+point, limited palette) + eval-frameworks (rubric head-to-head sliced
+by criterion, regression vs v1 baseline). All read in full,
+security-checked: methodology only, no scripts, no credentials.
+Fee re-verified FREE: kit `fee show` -> no_entry_fee; API fee=null.
+Kit re-downloaded fresh; RULES.txt judge criteria in order:
+(1) full scene, (2) funny weightless noodle struggle, (3) corgi charm,
+(4) visual craft, (5) inventiveness as one whole scene; dog, cup and
+Earth findable at a glance; clutter does not count.
+
+### Concepts compared (all rendered + visually inspected)
+- A. Noodle-ring struggle: corgi tilted, escaping cup top-right,
+  chopsticks chasing it, one noodle bundle looping around the helmet
+  like a Saturn ring into the slurping mouth, tongue out, eyes crossed
+  up, egg/chashu/scallions orbiting, huge Earth window fills frame,
+  zero cabin clutter. Winner.
+- B. Extreme close-up face + giant foreground cup: charming and huge,
+  but chopsticks hold nothing (noodle rises on its own) and small
+  gibberish text-like marks on cup/patch. Dropped (known flaw).
+- C. Sideways bliss, whole body, tethered red cup: clean, but raised
+  chopsticks are empty and closed eyes lose viewer connection; too
+  close to v1's composition. Dropped.
+
+### Head-to-head v2-A vs v1 (rubric, sliced)
+1. Full scene: tie — both show corgi, suit, window, Earth, cup,
+   chopsticks, slurp. A larger in frame.
+2. Funny struggle: A wins clearly — escaping cup + noodle ring +
+   crossed eyes is a weightless wrestling gag; v1 is a calm slurp.
+3. Charm: near tie — v1 face slightly cuter, A tongue/cross-eyes
+   funnier; no decisive loss.
+4. Craft: A wins — no cabin-edge clutter (photo/plant/plush gone),
+   one window, one action line cup->ring->chopsticks->mouth.
+5. Inventiveness: A wins — Saturn-ring noodle orbit is the take.
+Verdict: submit A; expected decisive margin on criteria 2/4/5.
+
+### 3x analysis (v2)
+1. Criteria/judge: every element oversized; action line reads <2s.
+2. Differentiation: generic entries = dog near bowl; A = noodle orbit
+   gag, instantly distinguishable in pairwise thumbnail.
+3. Weaknesses: tiny illegible mark on cup (not readable text, no
+   watermark); helmet glass reflection near ear is clean; anatomy
+   correct, ears inside helmet, two paws, chopsticks grip noodles.
+
+### 3x file review (v2)
+1. Compliance: main.py root writes /output/entry.png; entry.jpg
+   1024x1024 JPEG 265,436 bytes (<1 MiB); original; MIT LICENSE;
+   README 3 live badges.
+2. Entry file: hand-written stdlib main.py; second pass adds JPEG
+   SOF dimension check (1024x1024) on top of whole-JPEG + size checks;
+   deterministic, no network/secrets.
+3. Package: README updated to v2 scene; CANDIDATES records concepts,
+   head-to-head, 3x+3x; no extra files ship.
